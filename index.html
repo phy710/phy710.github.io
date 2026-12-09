@@ -1,682 +1,362 @@
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" slick-uniqueid="3">
+<!doctype html>
+<html lang="en">
 <head>
-    <!--meta data-->
-	<meta name="google-site-verification" content="-rMHxo-cl0Jew02VvS79wZX7LGscTuFAdqKXFv1OWYY" />
-	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta name="keywords" content="Hongyi Pan, Northwestern University, NWU, NU, 美国西北大学>
-    <meta name="description" content="Hongyi Pan's Homepage">
-	<!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
-	
-    <link rel="stylesheet" href="./css/jemdoc.css" type="text/css">
-    <style type="text/css">
-	</style>
-    <title>Hongyi Pan - Homepage</title>
-<!-- 	<link rel="shortcut icon" href="./avatar/icon/NU.jpg"> -->
-<!--     <link rel="apple-touch-icon" sizes="180x180" href="./avatar/icon/NU.jpg"> -->
-<!--     <link rel="icon" type="image/png" sizes="16x16" href="./avatar/icon/NU.jpg"> -->
-<!--     <link rel="manifest" href="./avatar/icon/NU.jpg"> -->
-<!--     <link rel="mask-icon" href="./avatar/icon/NU.jpg" color="#5bbad5"> -->
-    <meta name="theme-color" content="#ffffff">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="-rMHxo-cl0Jew02VvS79wZX7LGscTuFAdqKXFv1OWYY">
+  <meta name="description" content="Hongyi Pan, Ph.D. Medical imaging AI, federated foundation models, multicenter benchmarks, and efficient learning.">
+  <meta name="theme-color" content="#f6f5ef">
+  <title>Hongyi Pan, Ph.D. | Medical Imaging AI</title>
+  <link rel="stylesheet" href="css/academic.css">
 </head>
-
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="shell nav" aria-label="Main navigation">
+      <a class="wordmark" href="./">Hongyi Pan</a>
+      <div class="nav-links">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#about">About</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="kicker">Medical Imaging AI</p>
+        <h1 id="name">Hongyi Pan<span>, Ph.D.</span></h1>
+        <p class="lede">I develop AI for medical imaging that can learn across institutions and generalize to new clinical sites.</p>
+        <p class="intro">Postdoctoral Research Fellow at Northwestern University with Ulas Bagci. I join Mayo Clinic Florida in February 2027.</p>
+        <div class="actions">
+          <a class="button" href="#research">Explore research <span aria-hidden="true">↓</span></a>
+          <a href="https://scholar.google.com/citations?user=23I1CMYAAAAJ">Google Scholar</a>
+          <a href="cv.pdf">CV</a>
+          <a href="resume.pdf">Résumé</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="avatar/photo.jpg" alt="Hongyi Pan" fetchpriority="high">
+      </figure>
+    </section>
 
-    <div id="layout-content" style="margin-top: 25px">
+    <section id="research" class="section" aria-labelledby="research-title">
+      <h2 id="research-title">Selected research</h2>
+      <div class="research-grid">
+        <article class="grant">
+          <p class="kicker">NIH K99/R00 · Principal Investigator</p>
+          <h3>Cyst-Suite</h3>
+          <p>A federated foundation model for pancreatic cyst management and cancer risk stratification.</p>
+          <small>NIH/NIBIB · 1K99EB039097-01</small>
+        </article>
+        <article class="project">
+          <img src="projects/CVPR2026/thunder.png" alt="Figure from the LUMINA mammography benchmark paper">
+          <div>
+            <p class="kicker">CVPR 2026</p>
+            <h3>LUMINA</h3>
+            <p>A multi-vendor mammography benchmark and protocol for harmonizing images across scanner vendors and energy settings.</p>
+            <a href="https://openaccess.thecvf.com/content/CVPR2026/html/Pan_LUMINA_A_Multi-Vendor_Mammography_Benchmark_with_Energy_Harmonization_Protocol_CVPR_2026_paper.html">Read the paper <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <img src="projects/MICCAIW2026/pipeline.png" alt="Pipeline figure for the BreastMammo and DenseMammo benchmarks">
+          <div>
+            <p class="kicker">MICCAI 2026 Workshop · Best Paper Award</p>
+            <h3>BreastMammo &amp; DenseMammo</h3>
+            <p>Benchmarks for evaluating mammography models across datasets and breast densities.</p>
+            <a href="https://nubagcilab.github.io/BreastMammo/">Project page <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <img src="projects/publications/cyst-x.png" alt="Cyst-X pancreatic MRI risk prediction pipeline" loading="lazy">
+          <div>
+            <p class="kicker">Pancreatic MRI</p>
+            <h3>Cyst-X</h3>
+            <p>A multicenter dataset and federated AI project for pancreatic cyst malignancy risk prediction.</p>
+            <a href="https://nubagcilab.github.io/Cyst-X/">Project page <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
 
-        <table>
-            <tbody>
-                <tr>
-                    <td width="80%" valign="top" height="173">
-                        <b><font face="Verdana" size="6">Hongyi Pan</font></b>
-                        <br>
-                        <br>
-        I am a Postdoctoral Research Fellow at <a href="https://www.northwestern.edu/" target="_blank">Northwestern University</a>, <a href="https://bagcilab.com/" target="_blank">Machine and Hybrid Intelligence Lab</a>, collaborating with Prof. <a href="https://scholar.google.com/citations?user=9LUdPM4AAAAJ&hl=en" target="_blank">Ulas Bagci</a>. I received my Ph.D. degree in Electrical and Computer Engineering from <a href="https://ece.uic.edu/" target="_blank">University of Illinois Chicago</a> in 2023, where I was advised by Prof. <a href="https://scholar.google.com/citations?user=apugsswAAAAJ&hl=en" target="_blank">Ahmet Enis Cetin</a>. I am the Principal Investigator on an NIH K99/R00 Pathway to Independence Award funded by NIH/NIBIB for the <b>Cyst-Suite</b> project (1K99EB039097-01), developing federated foundation models for pancreatic cyst management and cancer risk stratification.
-        </p>
-	<p>
-		My research lies at the intersection of medical image analysis, computer vision, and machine learning. I focus on developing privacy-preserving federated foundation models, robust domain generalization and pixel-space harmonization frameworks for multi-center clinical cohorts, and frequency-inspired neural network architectures (e.g., discrete cosine and Hadamard transforms) for efficient edge computing. My work has led to widely benchmarked datasets and clinical AI frameworks—including Cyst-X for multi-center pancreatic MRI risk stratification, LUMINA for vendor-harmonized full-field digital mammography (CVPR 2026), and BreastMammo/DenseMammo for tissue-specific domain generalization (MICCAI 2026). In addition to my research, I serve as an Associate Editor for Signal, Image and Video Processing.	</p>
+    <section id="publications" class="section" aria-labelledby="publications-title">
+      <div class="section-heading">
+        <h2 id="publications-title">Selected publications</h2>
+        <a href="https://scholar.google.com/citations?user=23I1CMYAAAAJ">All publications on Google Scholar <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="publication-note">* denotes equal contribution.</p>
+      <ol class="publication-list">
+        <li class="publication">
+          <img src="./projects/MICCAIW2026/pipeline.png" alt="" loading="lazy">
+          <div>
+            <h3>BreastMammo and DenseMammo: Benchmarks for Mammography Domain Generalization.</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Gorkem Durak, Halil Ertugrul Aktas, Andrea Mia Bejar, Mustafa Ege Seker, Nebile Alibeyoglu, Rumeysa Guclu, Rana Gunoz Comert Bozkurt, Sibel Ozkan Gurdal, Neslihan Cabioglu, Beyza Ozcinar, Ravza Yilmaz, Vahit Ozmen, Erkin Aribal, Sukru Mehmet Erturk, Yalda Zafari, Mohamed Mabrok, Kayhan Batmanghelich, Mohammad Yaqub, Ziyue Xu, Ulas Bagci.</p>
+            <p class="venue"><em>MICCAI 2026 Workshop Deep-Brea3th (Best Paper Award)</em>, 2026.</p>
+            <p class="paper-links"><a href="https://papers.miccai.org/miccai-2026-sat/paper/Deep_Brea3th_021.pdf">Conference</a> <a href="https://nubagcilab.github.io/BreastMammo/">Project</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/IJCAI2026/logo.png" alt="" loading="lazy">
+          <div>
+            <h3>Discrete Cosine Transform-Based Decorrelated Attention for Vision Transformers.</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Emadeldeen Hamdan, Xin Zhu, Ahmet Enis Cetin, Ulas Bagci.</p>
+            <p class="venue"><em>International Joint Conference on Artificial Intelligence</em> (<i><b>IJCAI</b></i>), 2026.</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2405.13901">ArXiv</a> <a href="https://github.com/NUBagciLab/DCT-Transformer">Code</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/CVPR2026/thunder.png" alt="" loading="lazy">
+          <div>
+            <h3>LUMINA: A Multi-Vendor Mammography Benchmark with Energy Harmonization Protocol.</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Gorkem Durak, Halil Ertugrul Aktas, Andrea M. Bejar, Baver Tutun, Emre Uysal, Ezgi Bulbul, Mehmet Fatih Dogan, Berrin Erok, Berna Akkus Yildirim, Sukru Mehmet Erturk, Ulas Bagci.</p>
+            <p class="venue"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em> (<i><b>CVPR</b></i>), 2026.</p>
+            <p class="paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Pan_LUMINA_A_Multi-Vendor_Mammography_Benchmark_with_Energy_Harmonization_Protocol_CVPR_2026_paper.html">Conference</a> <a href="https://github.com/NUBagciLab/LUMINA">Code</a> <a href="https://www.youtube.com/watch?v=rtUfsZegJCM">Presentation</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <figure class="publication-figure">
+            <a href="projects/publications/cyst-x.png"><img src="projects/publications/cyst-x.png" alt="Cyst-X workflow from multicenter MRI through pancreas segmentation and risk classification" loading="lazy"></a>
+            <figcaption>From the <a href="https://arxiv.org/abs/2507.22017">preprint</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+          </figure>
+          <div>
+            <h3>Cyst-X: A Multicenter MRI Benchmark for Pancreatic Cyst Risk Stratification and Cross-Institutional AI</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>*, Gorkem Durak*, Halil Ertugrul Aktas, Ziliang Hong, Zhixiang Wang, et al.</p>
+            <p class="venue">arXiv preprint · Revised 2026</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2507.22017">Preprint</a> <a href="https://nubagcilab.github.io/Cyst-X/">Project</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <figure class="publication-figure">
+            <a href="projects/publications/ultrasound-federated.png"><img src="projects/publications/ultrasound-federated.png" alt="Federated breast ultrasound classification workflow with synthetic image sharing" loading="lazy"></a>
+            <figcaption>From the <a href="https://arxiv.org/abs/2506.23334">preprint</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+          </figure>
+          <div>
+            <h3>Federated Breast Cancer Detection Enhanced by Synthetic Ultrasound Image Augmentation</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Ziliang Hong, Gorkem Durak, Ziyue Xu, Ulas Bagci.</p>
+            <p class="venue">IEEE EMBC 2026</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2506.23334">Preprint</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <figure class="publication-figure">
+            <a href="projects/publications/vhu-net.png"><img src="projects/publications/vhu-net.png" alt="VHU-Net model architecture and MRI bias field correction workflow" loading="lazy"></a>
+            <figcaption>From the <a href="https://arxiv.org/abs/2506.19181">preprint</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+          </figure>
+          <div>
+            <h3>VHU-Net: Variational Hadamard U-Net for Body MRI Bias Field Correction</h3>
+            <p class="authors">Xin Zhu, Ahmet Enis Cetin, Gorkem Durak, Batuhan Gundogdu, Ziliang Hong, <strong>Hongyi Pan</strong>, et al.</p>
+            <p class="venue">Medical Image Analysis, 2026</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2506.19181">Preprint</a> <a href="https://doi.org/10.1016/j.media.2026.103955">Journal</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <figure class="publication-figure">
+            <a href="projects/publications/adaptive-aggregation.png"><img src="projects/publications/adaptive-aggregation.png" alt="Adaptive aggregation scheme for federated pancreas MRI segmentation" loading="lazy"></a>
+            <figcaption>From the <a href="https://arxiv.org/abs/2410.22530">preprint</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+          </figure>
+          <div>
+            <h3>Adaptive Aggregation Weights for Federated Segmentation of Pancreas MRI</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Gorkem Durak, Zheyuan Zhang, Yavuz Taktak, Elif Keles, et al.</p>
+            <p class="venue">IEEE ISBI 2025</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2410.22530">Preprint</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/ICASSP2025/icon.jpg" alt="" loading="lazy">
+          <div>
+            <h3>Frequency-Based Federated Domain Generalization for Polyp Segmentation</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Debesh Jha, Koushik Biswas, Ulas Bagci.</p>
+            <p class="venue"><em>IEEE International Conference on Acoustics, Speech and Signal Processing</em> (<i><b>ICASSP</b></i>), 2025.</p>
+            <p class="paper-links"><a href="https://ieeexplore.ieee.org/abstract/document/10889662">Conference</a> <a href="https://github.com/NUBagciLab/ICASSP2025-FDGPolyp">Code</a> <a href="https://youtu.be/F_nqLbczKgM">Presentation</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/TNNLS2024/3-pod.png" alt="" loading="lazy">
+          <div>
+            <h3>Multi-Channel Orthogonal Transform-Based Perceptron Layers for Efficient ResNets</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Emadeldeen Hamdan, Xin Zhu, Salih Atici, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>IEEE Transactions on Neural Networks and Learning Systems</em> (<i><b>TNNLS</b></i>), 2024.</p>
+            <p class="paper-links"><a href="https://ieeexplore.ieee.org/abstract/document/10506207">Journal</a> <a href="https://github.com/phy710/transform-based-layers">Code</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/ICASSP2024/icon.png" alt="" loading="lazy">
+          <div>
+            <h3>Domain Generalization with Fourier Transform and Soft Thresholding</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Bin Wang, Zheyuan Zhang, Xin Zhu, Debesh Jha, Ahmet Enis Cetin, Concetto Spampinato, Ulas Bagci.</p>
+            <p class="venue"><em>IEEE International Conference on Acoustics, Speech and Signal Processing</em> (<i><b>ICASSP</b></i>), 2024.</p>
+            <p class="paper-links"><a href="https://ieeexplore.ieee.org/abstract/document/10446303">Conference</a> <a href="https://github.com/phy710/ICASSP2024-FDG-ST">Code</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/EAAI2024/AE_DCST_F.jpg" alt="" loading="lazy">
+          <div>
+            <h3>A novel asymmetrical autoencoder with a sparsifying discrete cosine Stockwell transform layer for gearbox sensor data compression</h3>
+            <p class="authors">Xin Zhu, Daoguang Yang, <strong>Hongyi Pan</strong>, Hamid Reza Karimi, Didem Ozevin, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>Engineering Applications of Artificial Intelligence</em> (<i><b>EAAI</b></i>), 2024.</p>
+            <p class="paper-links"><a href="https://www.sciencedirect.com/science/article/pii/S0952197623015063">Journal</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/gazegnn/icon.png" alt="" loading="lazy">
+          <div>
+            <h3>GazeGNN: A Gaze-Guided Graph Neural Network for Chest X-ray Classification</h3>
+            <p class="authors">Bin Wang*, <strong>Hongyi Pan</strong>*, Armstrong Aboah, Zheyuan Zhang, Elif Keles, Drew Torigian, Baris Turkbey, Elizabeth Krupinski, Jayaram Udupa, Ulas Bagci.</p>
+            <p class="venue"><em>Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision</em> (<i><b>WACV</b></i>), 2024.</p>
+            <p class="paper-links"><a href="https://openaccess.thecvf.com/content/WACV2024/html/Wang_GazeGNN_A_Gaze-Guided_Graph_Neural_Network_for_Chest_X-Ray_Classification_WACV_2024_paper.html">Conference</a> <a href="https://github.com/ukaukaaaa/GazeGNN">Code</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/APWC2023/icon.jpg" alt="" loading="lazy">
+          <div>
+            <h3>Robust Array Signal Processing Using L1-Kernel-Based Principal Component Analysis</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Erdem Koyuncu, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>IEEE-APS Topical Conference on Antennas and Propagation in Wireless Communications</em> (<i><b>APWC</b></i>), 2023.</p>
+            <p class="paper-links"><a href="https://ieeexplore.ieee.org/abstract/document/10297439">Conference</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/ScienceAdvance2023/icon.png" alt="" loading="lazy">
+          <div>
+            <h3>Electromagnetically Unclonable Functions Generated by Non-Hermitian Absorber-Emitter</h3>
+            <p class="authors">Minye Yang, Zhilu Ye, <strong>Hongyi Pan</strong>, Mohamed Farhat, Ahmet Enis Cetin, Pai-Yen Chen.</p>
+            <p class="venue"><em>Science Advances</em>, 2023</p>
+            <p class="paper-links"><a href="https://www.science.org/doi/full/10.1126/sciadv.adg7481">Journal</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/ICML2023/ht-perceptron.png" alt="" loading="lazy">
+          <div>
+            <h3>A Hybrid Quantum-Classical Approach based on the Hadamard Transform for the Convolutional Layer</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Xin Zhu, Salih Furkan Atici, Ahmet Cetin.</p>
+            <p class="venue"><em>International Conference on Machine Learning</em> (<i><b>ICML</b></i>), 2023.</p>
+            <p class="paper-links"><a href="https://proceedings.mlr.press/v202/pan23d.html">Conference</a> <a href="https://github.com/phy710/icml2023-ht">Code</a> <a href="https://youtu.be/1J_m7HvO8eM">Presentation</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/ICASSP2023_1/model.png" alt="" loading="lazy">
+          <div>
+            <h3>Real-Time Wireless ECG-Derived Respiration Rate Estimation using an Autoencoder with a DCT Layer</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>*, Xin Zhu*, Zhilu Ye*, Pai-Yen Chen, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>IEEE International Conference on Acoustics, Speech and Signal Processing</em> (<i><b>ICASSP</b></i>), 2023.</p>
+            <p class="paper-links"><a href="https://ieeexplore.ieee.org/abstract/document/10094831">Conference</a> <a href="https://github.com/phy710/ICASSP2023-AE-DCT">Code</a> <a href="https://youtu.be/eS74gUV2d4o">Presentation</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/ICASSP2023_2/modelfig.png" alt="" loading="lazy">
+          <div>
+            <h3>Classification of the Cervical Vertebrae Maturation (CVM) Stages Using the Tripod Network</h3>
+            <p class="authors">Salih Atici*, <strong>Hongyi Pan</strong>*, Mohammed H Elnagar, Veerasathpurush Allareddy, Omar Suhaym, Rashid Ansari, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>IEEE International Conference on Acoustics, Speech and Signal Processing</em> (<i><b>ICASSP</b></i>), 2023.</p>
+            <p class="paper-links"><a href="https://ieeexplore.ieee.org/abstract/document/10094906">Conference</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/TECS2022/icon.png" alt="" loading="lazy">
+          <div>
+            <h3>Block Walsh–Hadamard Transform-based Binary Layers in Deep Neural Networks</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Diaa Badawi, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>ACM Transactions on Embedded Computing Systems</em> (<i><b>TECS</b></i>), 2022.</p>
+            <p class="paper-links"><a href="https://dl.acm.org/doi/abs/10.1145/3510026">Journal</a> <a href="https://github.com/phy710/Block-Walsh-Hadamard-Transform-Layer-Speed-Test">Code</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/IEEESensors2022/icon.jpg" alt="" loading="lazy">
+          <div>
+            <h3>Detecting Anomaly in Chemical Sensors via L1-Kernel-Based Principal Component Analysis</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Diaa Badawi, Ishaan Bassi, Sule Ozev, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>IEEE Sensors Letters</em>, 2022.</p>
+            <p class="paper-links"><a href="https://ieeexplore.ieee.org/abstract/document/9900416">Journal</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/ICASSP2022/icon.png" alt="" loading="lazy">
+          <div>
+            <h3>Multiplication-avoiding variant of power iteration with applications</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Diaa Badawi, Runxuan Miao, Erdem Koyuncu, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>IEEE International Conference on Acoustics, Speech and Signal Processing</em> (<i><b>ICASSP</b></i>), 2022.</p>
+            <p class="paper-links"><a href="https://ieeexplore.ieee.org/abstract/document/9746105">Conference</a> <a href="https://youtu.be/bGhSJHl7XdM">Presentation</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/CVPRW2022/icon.jpg" alt="" loading="lazy">
+          <div>
+            <h3>Deep Neural Network With Walsh-Hadamard Transform Layer for Ember Detection During a Wildfire</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Diaa Badawi, Chang Chen, Adam Watts, Erdem Koyuncu, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops</em> (<i><b>CVPRW</b></i>), 2022.</p>
+            <p class="paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2022W/PBVS/html/Pan_Deep_Neural_Network_With_Walsh-Hadamard_Transform_Layer_for_Ember_Detection_CVPRW_2022_paper.html">Conference</a> <a href="https://youtu.be/E0VQbdTDSmQ">Presentation</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/EUSIPCO2021/icon.png" alt="" loading="lazy">
+          <div>
+            <h3>Robust Principal Component Analysis Using a Novel Kernel Related with the L1-Norm</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Diaa Badawi, Erdem Koyuncu, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>European Signal Processing Conferences</em> (<i><b>EUSIPCO</b></i>), 2021.</p>
+            <p class="paper-links"><a href="https://ieeexplore.ieee.org/abstract/document/9615961">Conference</a> <a href="https://youtu.be/6Tzwi1IO2a8">Presentation</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/CVPRW2021/st.png" alt="" loading="lazy">
+          <div>
+            <h3>Fast Walsh-Hadamard Transform and Smooth-Thresholding Based Binary Layers in Deep Neural Networks</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Diaa Badawi, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops</em> (<i><b>CVPRW</b></i>), 2021.</p>
+            <p class="paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2021W/BiVision/html/Pan_Fast_Walsh-Hadamard_Transform_and_Smooth-Thresholding_Based_Binary_Layers_in_Deep_CVPRW_2021_paper.html">Conference</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/MDPISensors2020/icon.png" alt="" loading="lazy">
+          <div>
+            <h3>Computationally Efficient Wildfire Detection Method Using a Deep Convolutional Network Pruned via Fourier Analysis</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Diaa Badawi, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>MDPI Sensors</em>, 2020.</p>
+            <p class="paper-links"><a href="https://www.mdpi.com/1424-8220/20/10/2891">Journal</a> <a href="https://www.youtube.com/watch?v=6WNENFYfAv0&t=55s">Demo</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/ICIP2020/icon.png" alt="" loading="lazy">
+          <div>
+            <h3>Fourier Domain Pruning of MobileNet-V2 with Application to Video Based Wildfire Detection</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Diaa Badawi, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>International Conference on Pattern Recognition</em> (<i><b>ICPR</b></i>), 2020.</p>
+            <p class="paper-links"><a href="https://ieeexplore.ieee.org/abstract/document/9412613">Conference</a> <a href="https://youtu.be/wUexwDwJ9fU">Presentation</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/SIVP2020/icon.png" alt="" loading="lazy">
+          <div>
+            <h3>Additive Neural Network for Forest Fire Detection</h3>
+            <p class="authors"><strong>Hongyi Pan</strong>, Diaa Badawi, Xi Zhang, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>Signal, Image and Video Processing (<i><b>SIVP</b></i>)</em>, 2020.</p>
+            <p class="paper-links"><a href="https://link.springer.com/article/10.1007/s11760-019-01600-7">Journal</a></p>
+          </div>
+        </li>
+        <li class="publication">
+          <img src="./projects/IEEEJournalofSelectedTopicsinSignalProcessing2020/icon.png" alt="" loading="lazy">
+          <div>
+            <h3>Computationally Efficient Spatio-Temporal Dynamic Texture Recognition for Volatile Organic Compound (VOC) Leakage Detection in Industrial Plants</h3>
+            <p class="authors">Diaa Badawi, <strong>Hongyi Pan</strong>, Sinan Cem Cetin, Ahmet Enis Cetin.</p>
+            <p class="venue"><em>IEEE Journal of Selected Topics in Signal Processing (<i><b>J-STSP</b></i>)</em>, 2020.</p>
+            <p class="paper-links"><a href="https://ieeexplore.ieee.org/abstract/document/9016134">Journal</a></p>
+          </div>
+        </li>
+      </ol>
+    </section>
 
-                            <br>
-                            <strong>Email:</strong><br>
-							&nbsp&nbsp&nbsp hongyi.pan@northwestern.edu <br>
-                            
-                            
-				            
-				            <br>
-				            <a href="https://scholar.google.com/citations?user=23I1CMYAAAAJ&hl=en" target="_blank">Google Scholar</a> - 
-				            <a href="https://github.com/phy710" target="_blank">GitHub</a> - 
-				  	    <a href="https://www.linkedin.com/in/hongyi-pan-67a2b1181/" target="_blank">LinkedIn</a> - 	
-				  	     <a href="./resume.pdf" target="_blank">Resume</a>
-                            <br>
-				
-                        </p>
-                    </td>
-                    
-                    <td width="20%" valign="top" height="173">
-                        <img height="320" id="photo" style="padding: 10pt 30pt 0pt 10pt; float: left; display: inline;" src="avatar/photo.jpg">
-                    </td>
-
-                </tr>
-            </tbody>
-        </table>
-<!-- 
-        <h2>Short Bio</h2>
-        <p style="text-align: justify;">
-		I am now an Ph.D. student at <a href="https://www.northwestern.edu/" target="_blank">Northwestern University</a>, supervised by Prof. <a href="https://scholar.google.com/citations?user=9LUdPM4AAAAJ&hl=en" target="_blank">Ulas Bagci</a>.
-		I get my B.Eng degree in computer science from <a href="https://www.shanghaitech.edu.cn/eng/" target="_blank">ShanghaiTech University</a> in 2022, working with Prof. <a href="https://scholar.google.com/citations?hl=en&user=v6VYQC8AAAAJ" target="_blank">Dinggang Shen</a> and Prof. <a href="https://faculty.sist.shanghaitech.edu.cn/zhaoziping/index.html" target="_blank">Ziping Zhao</a>.
-        </p>
-	<p>
-		My research interests include eye tracking technique and object detection.
-	</p>
-
- -->
-<h2>Editorial Service</h2>
-    <table id="tbReviewer" border="0" width="100%">
-        <tbody>
-            <tr>
-					<td>&nbsp;&nbsp;Associate Editor, <a href="https://www.springer.com/journal/11760" target="_blank">Signal, Image and Video Processing</a></td>
-					<td>June 2023 – Present</td>
-                </tr>
-				   
-		    
-            </tbody>
-        </table>
-	    
-<h2>Selected Publications (* denotes equal contribution)</h2>
-<table border="0" width="100%">
-    <tbody>
-        <tr>
-            <td>
-                <br>
-            </td>
-        </tr>
-        
-	    <!-- VITON -->
-     
-<!--         <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/piton/framework.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Virtual Cloth Try-on based on Segment Anything and Conditional Generative Models</pt>
-                <br>
-                <br>
-                <strong>Bin Wang</strong>, Mingfu Liang.<br>
-                [<a href="https://ukaukaaaa.github.io/viton.html" target="_blank">Project Website</a>]&nbsp;
-
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-
-	<!-- BreastMammo and DenseMammo: Benchmarks for Mammography Domain Generalization. -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/MICCAIW2026/pipeline.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>BreastMammo and DenseMammo: Benchmarks for Mammography Domain Generalization.</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Gorkem Durak, Halil Ertugrul Aktas, Andrea Mia Bejar, Mustafa Ege Seker, Nebile Alibeyoglu, Rumeysa Guclu, Rana Gunoz Comert Bozkurt, Sibel Ozkan Gurdal, Neslihan Cabioglu, Beyza Ozcinar, Ravza Yilmaz, Vahit Ozmen, Erkin Aribal, Sukru Mehmet Erturk, Yalda Zafari, Mohamed Mabrok, Kayhan Batmanghelich, Mohammad Yaqub, Ziyue Xu, Ulas Bagci.<br>
-                <em>MICCAI 2026 Workshop Deep-Brea3th (Best Paper Award)</em>, 2026.<br>
-                [<a href="https://papers.miccai.org/miccai-2026-sat/paper/Deep_Brea3th_021.pdf" target="_blank">Conference</a>]&nbsp;
-		[<a href="https://nubagcilab.github.io/BreastMammo/" target="_blank">Project</a>]&nbsp;   
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>		
-	
-		<!-- Discrete Cosine Transform-Based Decorrelated Attention for Vision Transformers. -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/IJCAI2026/logo.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Discrete Cosine Transform-Based Decorrelated Attention for Vision Transformers.</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Emadeldeen Hamdan, Xin Zhu, Ahmet Enis Cetin, Ulas Bagci.<br>
-                <em>International Joint Conference on Artificial Intelligence</em> (<i><b>IJCAI</b></i>), 2026.<br>
-                [<a href="https://arxiv.org/abs/2405.13901" target="_blank">ArXiv</a>]&nbsp;
-		[<a href="https://github.com/NUBagciLab/DCT-Transformer" target="_blank">Code</a>]&nbsp;   
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>		
-
-
-	
-	<!-- LUMINA: A Multi-Vendor Mammography Benchmark with Energy Harmonization Protocol. -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/CVPR2026/thunder.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>LUMINA: A Multi-Vendor Mammography Benchmark with Energy Harmonization Protocol.</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Gorkem Durak, Halil Ertugrul Aktas, Andrea M. Bejar, Baver Tutun, Emre Uysal, Ezgi Bulbul, Mehmet Fatih Dogan, Berrin Erok, Berna Akkus Yildirim, Sukru Mehmet Erturk, Ulas Bagci.<br>
-                <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em> (<i><b>CVPR</b></i>), 2026.<br>
-                [<a href="https://openaccess.thecvf.com/content/CVPR2026/html/Pan_LUMINA_A_Multi-Vendor_Mammography_Benchmark_with_Energy_Harmonization_Protocol_CVPR_2026_paper.html" target="_blank">Conference</a>]&nbsp;
-		[<a href="https://github.com/NUBagciLab/LUMINA" target="_blank">Code</a>]&nbsp;   
-		[<a href="https://www.youtube.com/watch?v=rtUfsZegJCM" target="_blank">Presentation</a>]&nbsp; 
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>		
-
-	
-<!-- Domain Generalization with Fourier Transform and Soft Thresholding -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/ICASSP2025/icon.jpg" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Frequency-Based Federated Domain Generalization for Polyp Segmentation</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Debesh Jha, Koushik Biswas, Ulas Bagci.<br>
-                <em>IEEE International Conference on Acoustics, Speech and Signal Processing</em> (<i><b>ICASSP</b></i>), 2025.<br>
-                [<a href="https://ieeexplore.ieee.org/abstract/document/10889662" target="_blank">Conference</a>]&nbsp;
-		[<a href="https://github.com/NUBagciLab/ICASSP2025-FDGPolyp" target="_blank">Code</a>]&nbsp;   
-		[<a href="https://youtu.be/F_nqLbczKgM" target="_blank">Presentation</a>]&nbsp; 
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>		
-	
-<!-- Multi-Channel Orthogonal Transform-Based Perceptron Layers for Efficient ResNets  -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/TNNLS2024/3-pod.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Multi-Channel Orthogonal Transform-Based Perceptron Layers for Efficient ResNets </pt>
-                <br>
-		  <strong>Hongyi Pan</strong>, Emadeldeen Hamdan, Xin Zhu, Salih Atici, Ahmet Enis Cetin.<br>
-                <em>IEEE Transactions on Neural Networks and Learning Systems</em> (<i><b>TNNLS</b></i>), 2024.<br>
-                [<a href="https://ieeexplore.ieee.org/abstract/document/10506207" target="_blank">Journal</a>]&nbsp;
-		[<a href="https://github.com/phy710/transform-based-layers" target="_blank">Code</a>]&nbsp;    
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>   
-<!-- Domain Generalization with Fourier Transform and Soft Thresholding -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/ICASSP2024/icon.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Domain Generalization with Fourier Transform and Soft Thresholding</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Bin Wang, Zheyuan Zhang, Xin Zhu, Debesh Jha, Ahmet Enis Cetin, Concetto Spampinato, Ulas Bagci.<br>
-                <em>IEEE International Conference on Acoustics, Speech and Signal Processing</em> (<i><b>ICASSP</b></i>), 2024.<br>
-                [<a href="https://ieeexplore.ieee.org/abstract/document/10446303" target="_blank">Conference</a>]&nbsp;
-		[<a href="https://github.com/phy710/ICASSP2024-FDG-ST" target="_blank">Code</a>]&nbsp;    
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>	
-	
-<!-- A novel asymmetrical autoencoder with a sparsifying discrete cosine Stockwell transform layer for gearbox sensor data compression -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/EAAI2024/AE_DCST_F.jpg" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>A novel asymmetrical autoencoder with a sparsifying discrete cosine Stockwell transform layer for gearbox sensor data compression</pt>
-                <br>
-		 Xin Zhu, Daoguang Yang, <strong>Hongyi Pan</strong>, Hamid Reza Karimi, Didem Ozevin, Ahmet Enis Cetin.<br>
-                <em>Engineering Applications of Artificial Intelligence</em> (<i><b>EAAI</b></i>), 2024.<br>
-                [<a href="https://www.sciencedirect.com/science/article/pii/S0952197623015063" target="_blank">Journal</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>   
-
-	<!-- GazeGNN: A Gaze-Guided Graph Neural Network for Chest X-ray Classification -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/gazegnn/icon.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>GazeGNN: A Gaze-Guided Graph Neural Network for Chest X-ray Classification</pt>
-                <br>
-                Bin Wang*, <strong>Hongyi Pan</strong>*, Armstrong Aboah, Zheyuan Zhang, Elif Keles, Drew Torigian, Baris Turkbey, Elizabeth Krupinski, Jayaram Udupa, Ulas Bagci.<br>
-                <em>Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision</em> (<i><b>WACV</b></i>), 2024.<br>
-                [<a href="https://openaccess.thecvf.com/content/WACV2024/html/Wang_GazeGNN_A_Gaze-Guided_Graph_Neural_Network_for_Chest_X-Ray_Classification_WACV_2024_paper.html" target="_blank">Conference</a>]&nbsp;
-                [<a href="https://github.com/ukaukaaaa/GazeGNN" target="_blank">Code</a>]&nbsp;    
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>
-
-	<!-- Robust Array Signal Processing Using L1-Kernel-Based Principal Component Analysis -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/APWC2023/icon.jpg" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Robust Array Signal Processing Using L1-Kernel-Based Principal Component Analysis</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Erdem Koyuncu, Ahmet Enis Cetin.<br>
-                <em>IEEE-APS Topical Conference on Antennas and Propagation in Wireless Communications</em> (<i><b>APWC</b></i>), 2023.<br>
-                [<a href="https://ieeexplore.ieee.org/abstract/document/10297439" target="_blank">Conference</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>
-
-	
-	<!-- Electromagnetically unclonable functions generated by non-Hermitian absorber-emitter -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/ScienceAdvance2023/icon.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Electromagnetically Unclonable Functions Generated by Non-Hermitian Absorber-Emitter</pt>
-                <br>
-                Minye Yang, Zhilu Ye, <strong>Hongyi Pan</strong>, Mohamed Farhat, Ahmet Enis Cetin, Pai-Yen Chen.<br>
-                <em>Science Advances</em>, 2023<br>
-                [<a href="https://www.science.org/doi/full/10.1126/sciadv.adg7481" target="_blank">Journal</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>
-	
-	<!-- A Hybrid Quantum-Classical Approach based on the Hadamard Transform for the Convolutional Layer -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/ICML2023/ht-perceptron.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>A Hybrid Quantum-Classical Approach based on the Hadamard Transform for the Convolutional Layer</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Xin Zhu, Salih Furkan Atici, Ahmet Cetin.<br>
-                <em>International Conference on Machine Learning</em> (<i><b>ICML</b></i>), 2023.<br>
-                [<a href="https://proceedings.mlr.press/v202/pan23d.html" target="_blank">Conference</a>]&nbsp;
-                [<a href="https://github.com/phy710/icml2023-ht" target="_blank">Code</a>]&nbsp;    
-		[<a href="https://youtu.be/1J_m7HvO8eM" target="_blank">Presentation</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>
-	    
-	<!-- Real-Time Wireless ECG-Derived Respiration Rate Estimation using an Autoencoder with a DCT Layer -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/ICASSP2023_1/model.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Real-Time Wireless ECG-Derived Respiration Rate Estimation using an Autoencoder with a DCT Layer</pt>
-                <br>
-                <strong>Hongyi Pan</strong>*, Xin Zhu*, Zhilu Ye*, Pai-Yen Chen, Ahmet Enis Cetin.<br>
-                <em>IEEE International Conference on Acoustics, Speech and Signal Processing</em> (<i><b>ICASSP</b></i>), 2023.<br>
-                [<a href="https://ieeexplore.ieee.org/abstract/document/10094831" target="_blank">Conference</a>]&nbsp;
-                [<a href="https://github.com/phy710/ICASSP2023-AE-DCT" target="_blank">Code</a>]&nbsp;		
-		[<a href="https://youtu.be/eS74gUV2d4o" target="_blank">Presentation</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>    
-
-	<!-- Classification of the Cervical Vertebrae Maturation (CVM) Stages Using the Tripod Network -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/ICASSP2023_2/modelfig.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Classification of the Cervical Vertebrae Maturation (CVM) Stages Using the Tripod Network</pt>
-                <br>
-                Salih Atici*, <strong>Hongyi Pan</strong>*, Mohammed H Elnagar, Veerasathpurush Allareddy, Omar Suhaym, Rashid Ansari, Ahmet Enis Cetin.<br>
-                <em>IEEE International Conference on Acoustics, Speech and Signal Processing</em> (<i><b>ICASSP</b></i>), 2023.<br>
-                [<a href="https://ieeexplore.ieee.org/abstract/document/10094906" target="_blank">Conference</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>    
-	
-	<!-- Block Walsh–Hadamard Transform-based Binary Layers in Deep Neural Networks -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/TECS2022/icon.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Block Walsh–Hadamard Transform-based Binary Layers in Deep Neural Networks</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Diaa Badawi, Ahmet Enis Cetin.<br>
-                <em>ACM Transactions on Embedded Computing Systems</em> (<i><b>TECS</b></i>), 2022.<br>
-                [<a href="https://dl.acm.org/doi/abs/10.1145/3510026" target="_blank">Journal</a>]&nbsp;
-                [<a href="https://github.com/phy710/Block-Walsh-Hadamard-Transform-Layer-Speed-Test" target="_blank">Code</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>    
-	
-	<!-- Detecting Anomaly in Chemical Sensors via L1-Kernel-Based Principal Component Analysis -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/IEEESensors2022/icon.jpg" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Detecting Anomaly in Chemical Sensors via L1-Kernel-Based Principal Component Analysis</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Diaa Badawi, Ishaan Bassi, Sule Ozev, Ahmet Enis Cetin.<br>
-                <em>IEEE Sensors Letters</em>, 2022.<br>
-                [<a href="https://ieeexplore.ieee.org/abstract/document/9900416" target="_blank">Journal</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>   	
-
-	<!-- Multiplication-avoiding variant of power iteration with applications -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/ICASSP2022/icon.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Multiplication-avoiding variant of power iteration with applications</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Diaa Badawi, Runxuan Miao, Erdem Koyuncu, Ahmet Enis Cetin.<br>
-                <em>IEEE International Conference on Acoustics, Speech and Signal Processing</em> (<i><b>ICASSP</b></i>), 2022.<br>
-                [<a href="https://ieeexplore.ieee.org/abstract/document/9746105" target="_blank">Conference</a>]&nbsp;		
-		[<a href="https://youtu.be/bGhSJHl7XdM" target="_blank">Presentation</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>   	
-
-	<!-- Deep Neural Network With Walsh-Hadamard Transform Layer for Ember Detection During a Wildfire -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/CVPRW2022/icon.jpg" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Deep Neural Network With Walsh-Hadamard Transform Layer for Ember Detection During a Wildfire</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Diaa Badawi, Chang Chen, Adam Watts, Erdem Koyuncu, Ahmet Enis Cetin.<br>
-                <em>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops</em> (<i><b>CVPRW</b></i>), 2022.<br>
-                [<a href="https://openaccess.thecvf.com/content/CVPR2022W/PBVS/html/Pan_Deep_Neural_Network_With_Walsh-Hadamard_Transform_Layer_for_Ember_Detection_CVPRW_2022_paper.html" target="_blank">Conference</a>]&nbsp;
-		[<a href="https://youtu.be/E0VQbdTDSmQ" target="_blank">Presentation</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>   	
-
-	<!-- Robust Principal Component Analysis Using a Novel Kernel Related with the L1-Norm -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/EUSIPCO2021/icon.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Robust Principal Component Analysis Using a Novel Kernel Related with the L1-Norm</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Diaa Badawi, Erdem Koyuncu, Ahmet Enis Cetin.<br>
-                <em>European Signal Processing Conferences</em> (<i><b>EUSIPCO</b></i>), 2021.<br>
-                [<a href="https://ieeexplore.ieee.org/abstract/document/9615961" target="_blank">Conference</a>]&nbsp;
-                [<a href="https://youtu.be/6Tzwi1IO2a8" target="_blank">Presentation</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>   
-
-	<!-- Fast Walsh-Hadamard Transform and Smooth-Thresholding Based Binary Layers in Deep Neural Networks -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/CVPRW2021/st.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Fast Walsh-Hadamard Transform and Smooth-Thresholding Based Binary Layers in Deep Neural Networks</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Diaa Badawi, Ahmet Enis Cetin.<br>
-                <em>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops</em> (<i><b>CVPRW</b></i>), 2021.<br>
-                [<a href="https://openaccess.thecvf.com/content/CVPR2021W/BiVision/html/Pan_Fast_Walsh-Hadamard_Transform_and_Smooth-Thresholding_Based_Binary_Layers_in_Deep_CVPRW_2021_paper.html" target="_blank">Conference</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>   
-
-	<!-- Computationally Efficient Wildfire Detection Method Using a Deep Convolutional Network Pruned via Fourier Analysis -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/MDPISensors2020/icon.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Computationally Efficient Wildfire Detection Method Using a Deep Convolutional Network Pruned via Fourier Analysis</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Diaa Badawi, Ahmet Enis Cetin.<br>
-                <em>MDPI Sensors</em>, 2020.<br>
-                [<a href="https://www.mdpi.com/1424-8220/20/10/2891" target="_blank">Journal</a>]&nbsp;
-                [<a href="https://www.youtube.com/watch?v=6WNENFYfAv0&t=55s" target="_blank">Demo</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>   
-
-	<!-- Fourier Domain Pruning of MobileNet-V2 with Application to Video Based Wildfire Detection -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/ICIP2020/icon.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Fourier Domain Pruning of MobileNet-V2 with Application to Video Based Wildfire Detection</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Diaa Badawi, Ahmet Enis Cetin.<br>
-                <em>International Conference on Pattern Recognition</em> (<i><b>ICPR</b></i>), 2020.<br>
-                [<a href="https://ieeexplore.ieee.org/abstract/document/9412613" target="_blank">Conference</a>]&nbsp;
-		[<a href="https://youtu.be/wUexwDwJ9fU" target="_blank">Presentation</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>   
-
-	<!-- Additive Neural Network for Forest Fire Detection -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/SIVP2020/icon.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Additive Neural Network for Forest Fire Detection</pt>
-                <br>
-                <strong>Hongyi Pan</strong>, Diaa Badawi, Xi Zhang, Ahmet Enis Cetin.<br>
-                <em>Signal, Image and Video Processing (<i><b>SIVP</b></i>)</em>, 2020.<br>
-                [<a href="https://link.springer.com/article/10.1007/s11760-019-01600-7" target="_blank">Journal</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>   
-
-
-	<!-- Computationally Efficient Spatio-Temporal Dynamic Texture Recognition for Volatile Organic Compound (VOC) Leakage Detection in Industrial Plants -->
-        <tr>
-            <td>
-                <div align="center">
-                    <img width="300" style="padding: 0pt 10pt 0pt 0pt" src="./projects/IEEEJournalofSelectedTopicsinSignalProcessing2020/icon.png" alt="">
-                </div>
-            </td>
-            <td>
-                <pt>Computationally Efficient Spatio-Temporal Dynamic Texture Recognition for Volatile Organic Compound (VOC) Leakage Detection in Industrial Plants</pt>
-                <br>
-                Diaa Badawi, <strong>Hongyi Pan</strong>, Sinan Cem Cetin, Ahmet Enis Cetin.<br>
-                <em>IEEE Journal of Selected Topics in Signal Processing (<i><b>J-STSP</b></i>)</em>, 2020.<br>
-                [<a href="https://ieeexplore.ieee.org/abstract/document/9016134" target="_blank">Journal</a>]&nbsp;
-                <!--  <p style="color:red;font-size:60%;">  </p>
-                    <p style="color:red;font-size:100%;"> <em><a href="https://blog.siggraph.org/2022/07/siggraph-2022-technical-papers-awards-best-papers-and-honorable-mentions.html/" target="_blank" style="color:#FF0000;">Best Paper Honorable Mention Award</a></em></p> -->
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <br>
-                </td>
-            </tr>   
-	
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div>
+        <p>I completed my Ph.D. in Electrical and Computer Engineering at the University of Illinois Chicago in 2023, advised by Ahmet Enis Cetin. My work spans federated learning, domain generalization, and efficient neural network architectures.</p>
+        <p>I serve as an Associate Editor for <a href="https://www.springer.com/journal/11760">Signal, Image and Video Processing</a>.</p>
+        <div class="contact">
+          <a href="mailto:hongyipan1@gmail.com">Email</a>
+          <a href="https://github.com/phy710">GitHub</a>
+          <a href="https://www.linkedin.com/in/hongyi-pan-67a2b1181/">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="shell site-footer"><a href="#main">Back to top ↑</a></footer>
 </body>
 </html>
-<!--         <h2>News</h2>
-	    	<li>
-			[06/2022] One paper is accepted in <strong>MICCAI 2022</strong>.
-		</li>
-	    
-        	<li>
-        		[04/2022] I will join Machine & Hybrid Intelligence Lab as a Ph.D. student at Northwestern Unviersity.
-        	</li>
-        	<li>
-        		[03/2022] I receive Master offers from Yale, Upenn and a Ph.D. offer from Northwestern.
-        	</li>	    
-        	<li>
-        		[05/2021] One paper is accepted in <a href="http://2021.ieeessp.org/header.html" target="_blank">IEEE SSP 2021</a>.
-        	</li>
-
-        </table> -->
